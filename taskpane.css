@@ -1,0 +1,30 @@
+:root{--fg:#242424;--muted:#616161;--line:#e0e0e0;--panel:#fafafa;--accent:#0f6cbd;--warn:#a4262c}
+@media (prefers-color-scheme:dark){:root{--fg:#f0f0f0;--muted:#b0b0b0;--line:#3d3d3d;--panel:#2b2b2b;--accent:#6cb8f6;--warn:#f1707b}body{background:#1f1f1f}}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.4 "Segoe UI",system-ui,sans-serif;color:var(--fg)}
+#app{padding:12px;display:flex;flex-direction:column;gap:12px}
+.hd{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+h1{font-size:18px;margin:0}
+h2{font-size:13px;margin:0 0 6px;font-weight:600}
+.sub,.msg{color:var(--muted);font-size:12px}
+.msg{margin:6px 0 0}
+.icon{border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:6px;width:30px;height:30px;font-size:16px;cursor:pointer}
+.primary{background:var(--accent);color:#fff;border:0;border-radius:6px;padding:8px 16px;font-size:14px;cursor:pointer}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.status{color:var(--muted);font-size:12px}
+.status.err{color:var(--warn)}
+.headline{margin:0;font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px;text-align:center;min-width:0}
+.num{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+.lbl{font-size:11px;color:var(--muted)}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.list li{display:flex;gap:8px;align-items:flex-start;min-width:0}
+.when{flex:0 0 74px;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.what{min-width:0;flex:1}
+.what a{color:var(--accent);text-decoration:none;overflow-wrap:anywhere}
+.what a:hover{text-decoration:underline}
+.meta{color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+.past{opacity:.55}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:6px}
+.flag{color:var(--warn)}

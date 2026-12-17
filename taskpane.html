@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day Summary</title>
+  <link rel="stylesheet" href="taskpane.css">
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script src="config.js"></script>
+</head>
+<body>
+  <main id="app">
+    <header class="hd">
+      <div>
+        <h1 id="greeting">Day Summary</h1>
+        <div id="date" class="sub"></div>
+      </div>
+      <button id="refresh" class="icon" title="Refresh" aria-label="Refresh" hidden>&#8635;</button>
+    </header>
+
+    <section id="signin" class="card" hidden>
+      <p>Connect to Outlook to see today's meetings, unread email and flagged follow-ups.</p>
+      <button id="signin-btn" class="primary">Connect</button>
+    </section>
+
+    <div id="status" class="status" role="status"></div>
+
+    <section id="content" hidden>
+      <p id="headline" class="headline"></p>
+
+      <div class="tiles">
+        <div class="tile"><div class="num" id="k-meetings">-</div><div class="lbl">Meetings today</div></div>
+        <div class="tile"><div class="num" id="k-unread">-</div><div class="lbl">Unread in Inbox</div></div>
+        <div class="tile"><div class="num" id="k-today">-</div><div class="lbl">Received today</div></div>
+      </div>
+
+      <section class="card" id="next-card" hidden>
+        <h2>Next up</h2>
+        <div id="next"></div>
+      </section>
+
+      <section class="card">
+        <h2>Today's schedule</h2>
+        <ul id="schedule" class="list"></ul>
+        <p id="schedule-msg" class="msg"></p>
+      </section>
+
+      <section class="card">
+        <h2>Unread emails</h2>
+        <ul id="unread" class="list"></ul>
+        <p id="unread-msg" class="msg"></p>
+      </section>
+
+      <section class="card">
+        <h2>Flagged for follow-up</h2>
+        <ul id="flagged" class="list"></ul>
+        <p id="flagged-msg" class="msg"></p>
+      </section>
+
+      <p id="updated" class="msg"></p>
+    </section>
+  </main>
+  <script src="taskpane.js"></script>
+</body>
+</html>
